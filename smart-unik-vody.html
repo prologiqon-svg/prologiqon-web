@@ -5,9 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071725">
 
-  <title>IQ Cube – Ochrana pred únikom vody | PrologIQon</title>
+  <title>Ochrana pred únikom vody Martin, Turiec – IQ Cube | PrologIQon</title>
+  <meta name="description" content="Ochrana pred únikom vody IQ Cube v Martine, regióne Turiec a okolí. Senzory úniku vody, upozornenia do mobilu a automatické uzavretie prívodu vody so záložným napájaním.">
+  <link rel="canonical" href="https://prologiqon.sk/smart-unik-vody.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:title" content="Ochrana pred únikom vody Martin, Turiec – IQ Cube | PrologIQon">
+  <meta property="og:description" content="Detekcia úniku vody, hlásenie do mobilu a motorické uzavretie hlavného prívodu vody pre domy a byty v Martine, Turci a okolí.">
+  <meta property="og:url" content="https://prologiqon.sk/smart-unik-vody.html">
 
-  <meta name="description" content="IQ Cube od PrologIQon: ochrana pred únikom vody v dome alebo byte. Monitoring, upozornenia do mobilu a automatické uzavretie vody vrátane záložného napájania. Martin a okolie.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "IQ Cube – Ochrana pred únikom vody",
+    "serviceType": "Detekcia úniku vody a automatické uzavretie prívodu vody",
+    "provider": {
+      "@type": "Electrician",
+      "name": "PrologIQon",
+      "url": "https://prologiqon.sk/",
+      "telephone": "+421905897303",
+      "email": "prologiqon@gmail.com"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Martin" },
+      { "@type": "City", "name": "Vrútky" },
+      { "@type": "AdministrativeArea", "name": "Okres Martin" },
+      { "@type": "AdministrativeArea", "name": "Turiec" }
+    ],
+    "description": "Návrh, inštalácia a nastavenie systémov na detekciu úniku vody a automatické uzavretie hlavného prívodu vody v Martine, regióne Turiec a okolí."
+  }
+  </script>
 
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="https://prologiqon.sk/favicon-32x32.png?v=2">
@@ -136,6 +164,10 @@
       line-height: 1.8;
     }
 
+    .iq-lime {
+      color: #C5F35D;
+    }
+
     .water-button {
       display: inline-block;
       margin-top: 18px;
@@ -154,7 +186,7 @@
       filter: brightness(0.95);
     }
 
-    /* Fotografia – rovnaký princíp ako na stránke garáže */
+    /* Fotografia */
     .water-photo-section {
       background: #071725;
       padding: 0 24px 55px;
@@ -234,7 +266,6 @@
       margin: 0 0 14px;
     }
 
-    /* Zelené kruhy s fajkou – bez ikon nad názvami balíkov */
     .water-card ul {
       color: #52616d;
       line-height: 1.8;
@@ -290,13 +321,6 @@
       color: #071725;
     }
 
-    .water-price a {
-      color: #071725;
-      text-decoration: underline;
-      text-decoration-color: #9abf30;
-      text-underline-offset: 4px;
-    }
-
     .water-note {
       margin-top: 28px;
       padding: 22px;
@@ -339,6 +363,162 @@
       text-decoration: none;
     }
 
+    /* Dopytový formulár */
+    .water-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      padding: 20px;
+      overflow-y: auto;
+      background: rgba(3, 12, 20, 0.82);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .water-modal.is-open {
+      display: flex;
+    }
+
+    .water-modal-panel {
+      position: relative;
+      width: 100%;
+      max-width: 620px;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 30px;
+      background: #fff;
+      color: #071725;
+      border-radius: 12px;
+      box-shadow: 0 20px 70px rgba(0, 0, 0, 0.3);
+    }
+
+    .water-modal-panel h2 {
+      margin: 0 40px 10px 0;
+      font-size: 28px;
+    }
+
+    .water-modal-panel > p {
+      color: #52616d;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .water-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 6px;
+      background: #f0f3f5;
+      color: #071725;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .water-form {
+      display: grid;
+      gap: 15px;
+    }
+
+    .water-form label {
+      display: block;
+      margin-bottom: 6px;
+      color: #071725;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .water-form input:not([type="checkbox"]),
+    .water-form textarea {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px 13px;
+      border: 1px solid #cbd5dc;
+      border-radius: 6px;
+      background: #fff;
+      color: #071725;
+      font: inherit;
+    }
+
+    .water-form input[readonly] {
+      background: #f3f6f8;
+    }
+
+    .water-form textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .water-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #52616d;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .water-consent input {
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+
+    .water-consent label {
+      margin: 0;
+      color: #52616d;
+      font-weight: 400;
+    }
+
+    .water-consent a {
+      color: #071725;
+      text-decoration: underline;
+    }
+
+    .water-form-submit {
+      width: 100%;
+      margin-top: 4px;
+      padding: 14px 20px;
+      border: 0;
+      border-radius: 6px;
+      background: #C5F35D;
+      color: #071725;
+      font-weight: 800;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .water-form-submit:disabled {
+      opacity: 0.65;
+      cursor: wait;
+    }
+
+    .water-form-status {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 6px;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .water-form-status.is-visible {
+      display: block;
+    }
+
+    .water-form-status.success {
+      background: #edf7df;
+      color: #25420c;
+    }
+
+    .water-form-status.error {
+      background: #fff0f0;
+      color: #8b1e1e;
+    }
+
     @media (max-width: 900px) {
       .water-packages {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -369,6 +549,17 @@
 
       .water-packages {
         grid-template-columns: 1fr;
+      }
+
+      .water-modal {
+        padding: 10px;
+        align-items: flex-start;
+      }
+
+      .water-modal-panel {
+        padding: 24px 18px;
+        margin: 10px 0;
+        max-height: none;
       }
     }
   </style>
@@ -422,15 +613,15 @@
     <!-- ÚVOD -->
     <section class="water-hero">
       <div class="water-inner">
-        <div class="water-label">PrologIQon · IQ Cube pre ochranu vody</div>
+        <div class="water-label">PrologIQon · Martin, Turiec a okolie · IQ Cube pre ochranu vody</div>
 
-        <h1><span style="color:#C5F35D;">IQ</span> Cube - ochrana pred únikom vody. Aj keď nie ste doma.</h1>
+        <h1>Ochrana pred únikom vody <span class="iq-lime">IQ</span> Cube v Martine a okolí. Aj keď nie ste doma.</h1>
 
         <p>
-          Malý únik vody môže spôsobiť veľké škody.
-          Vyberte si jednoduché sledovanie úniku s upozornením
-          do mobilu, automatické uzavretie vody alebo kompletnú
-          ochranu s centrálnym Zigbee riadením a záložným napájaním.
+          Malý únik vody môže spôsobiť veľké škody v dome, byte alebo technickej miestnosti.
+          Pre domácnosti v Martine, regióne Turiec a okolí navrhujeme jednoduché
+          sledovanie úniku s upozornením do mobilu, automatické uzavretie hlavného
+          prívodu vody aj kompletnú ochranu s centrálnym Zigbee riadením a záložným napájaním.
         </p>
 
         <a class="water-button" href="#balicky">
@@ -444,7 +635,7 @@
       <div class="water-photo">
         <img
           src="unik%20vody.png"
-          alt="Detekcia úniku vody v technickej miestnosti a upozornenie na mobile"
+          alt="Detekcia úniku vody v technickej miestnosti a upozornenie na mobile v regióne Martin"
           fetchpriority="high">
       </div>
     </section>
@@ -484,8 +675,16 @@
 
             <div class="water-price">
               <span>CENA</span>
-              <strong><a href="index.html#kontakt">Pre cenu nás kontaktujte</a></strong>
+              <strong>Pre cenu nás kontaktujte</strong>
             </div>
+
+            <button
+              type="button"
+              class="water-button water-inquiry"
+              data-package="IQ Cube – Monitoring (únik vody)"
+              data-price="Pre cenu nás kontaktujte">
+              Mám záujem
+            </button>
           </article>
 
           <article class="water-card">
@@ -507,8 +706,16 @@
 
             <div class="water-price">
               <span>CENA</span>
-              <strong><a href="index.html#kontakt">Pre cenu nás kontaktujte</a></strong>
+              <strong>Pre cenu nás kontaktujte</strong>
             </div>
+
+            <button
+              type="button"
+              class="water-button water-inquiry"
+              data-package="IQ Cube – Automatické uzavretie vody"
+              data-price="Pre cenu nás kontaktujte">
+              Mám záujem
+            </button>
           </article>
 
           <article class="water-card">
@@ -535,8 +742,16 @@
 
             <div class="water-price">
               <span>CENA</span>
-              <strong><a href="index.html#kontakt">Pre cenu nás kontaktujte</a></strong>
+              <strong>Pre cenu nás kontaktujte</strong>
             </div>
+
+            <button
+              type="button"
+              class="water-button water-inquiry"
+              data-package="IQ Cube – Kompletná ochrana pred únikom vody"
+              data-price="Pre cenu nás kontaktujte">
+              Mám záujem
+            </button>
           </article>
 
         </div>
@@ -550,11 +765,9 @@
           Zálohovanie brány a routera samo osebe nezaručuje napájanie
           motorického ventilu. Pri návrhu preto overíme aj napájanie
           ventilu a možnosť lokálneho fungovania automatizácie bez internetu.
-        </div>
-
-        <div class="water-note">
+          <br><br>
           <strong>Doprava:</strong> Pri realizácii mimo okresu Martin sa účtuje cestovné
-          vo výške 0,32 €/km.
+          vo výške <strong>0,32 €/km</strong>.
         </div>
       </div>
     </section>
@@ -567,7 +780,7 @@
         <div class="water-grid">
 
           <article class="water-card">
-            <h3>Určíme rizikové miesta</h3>
+            <h3>1. Určíme rizikové miesta</h3>
 
             <p>
               Dohodneme sa, kde potrebujete únik vody sledovať —
@@ -576,7 +789,7 @@
           </article>
 
           <article class="water-card">
-            <h3>Vyberieme vhodné riešenie</h3>
+            <h3>2. Vyberieme vhodné riešenie</h3>
 
             <p>
               Zohľadníme požadované upozornenia, dostupné pripojenie,
@@ -586,7 +799,7 @@
           </article>
 
           <article class="water-card">
-            <h3>Nainštalujeme a otestujeme</h3>
+            <h3>3. Nainštalujeme a otestujeme</h3>
 
             <p>
               Zariadenia umiestnime, nastavíme a preveríme,
@@ -604,28 +817,300 @@
     <!-- KONTAKT -->
     <section class="water-cta">
       <div class="water-inner">
-        <h2>Chcete mať únik vody pod kontrolou?</h2>
+        <h2>Chcete mať únik vody pod kontrolou v Martine a okolí?</h2>
 
         <p>
           Ozvite sa nám. Navrhneme vhodnú ochranu pre váš dom,
-          byt alebo technickú miestnosť. Pôsobíme v Martine a okolí.
+          byt alebo technickú miestnosť. Pôsobíme v Martine,
+          regióne Turiec a okolí.
         </p>
 
-        <a class="water-button" href="index.html#kontakt">
-          Kontaktovať PrologIQon
-        </a>
+        <button
+          type="button"
+          class="water-button water-inquiry"
+          data-package="Individuálny dopyt – IQ Cube ochrana pred únikom vody"
+          data-price="Podľa dohody">
+          Nezáväzne sa informovať
+        </button>
       </div>
     </section>
 
   </main>
 
   <footer class="water-footer">
-    <p>© PrologIQon · Martin a okolie</p>
-    <p><a href="smart-domacnost.html">Späť na Smart domácnosť</a></p>
+    <p>© PrologIQon · Martin, Turiec a okolie</p>
+    <p><a href="smart-domacnost.html">Späť na Smart domácnosť</a> · <a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a></p>
     <p><a href="index.html#kontakt">Kontakt</a></p>
   </footer>
 
+  <!-- Dopytový formulár -->
+  <div
+    class="water-modal"
+    id="water-modal"
+    aria-hidden="true">
+
+    <div
+      class="water-modal-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="water-modal-title">
+
+      <button
+        type="button"
+        class="water-modal-close"
+        id="water-modal-close"
+        aria-label="Zavrieť formulár">
+        &times;
+      </button>
+
+      <h2 id="water-modal-title">Nezáväzný dopyt</h2>
+
+      <p>
+        Vyplňte kontaktné údaje a ozveme sa vám s ďalším postupom.
+      </p>
+
+      <form
+        class="water-form"
+        id="water-inquiry-form"
+        action="https://api.web3forms.com/submit"
+        method="POST">
+
+        <input
+          type="hidden"
+          name="access_key"
+          value="d778e264-7744-4181-adea-b26a5d6d48b6">
+
+        <input
+          type="hidden"
+          name="subject"
+          value="Nový dopyt – IQ Cube ochrana pred únikom vody PrologIQon">
+
+        <input
+          type="hidden"
+          name="from_name"
+          value="Web PrologIQon – IQ Cube ochrana pred únikom vody">
+
+        <input
+          type="hidden"
+          name="redirect"
+          value="">
+
+        <div>
+          <label for="water-package">Vybraný balík</label>
+          <input
+            type="text"
+            id="water-package"
+            name="Vybraný balík"
+            value="Individuálny dopyt – IQ Cube ochrana pred únikom vody"
+            readonly>
+        </div>
+
+        <div>
+          <label for="water-price-input">Cena</label>
+          <input
+            type="text"
+            id="water-price-input"
+            name="Cena"
+            value="Podľa dohody"
+            readonly>
+        </div>
+
+        <div>
+          <label for="water-name">Meno a priezvisko *</label>
+          <input
+            type="text"
+            id="water-name"
+            name="Meno a priezvisko"
+            autocomplete="name"
+            required>
+        </div>
+
+        <div>
+          <label for="water-phone">Telefón *</label>
+          <input
+            type="tel"
+            id="water-phone"
+            name="Telefón"
+            autocomplete="tel"
+            required>
+        </div>
+
+        <div>
+          <label for="water-email">E-mail *</label>
+          <input
+            type="email"
+            id="water-email"
+            name="E-mail"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div>
+          <label for="water-town">Obec alebo mesto realizácie *</label>
+          <input
+            type="text"
+            id="water-town"
+            name="Obec alebo mesto realizácie"
+            autocomplete="address-level2"
+            required>
+        </div>
+
+        <div>
+          <label for="water-note-input">Poznámka</label>
+          <textarea
+            id="water-note-input"
+            name="Poznámka"
+            placeholder="Počet rizikových miest, priemer hlavného prívodu vody alebo ďalšie informácie."></textarea>
+        </div>
+
+        <div class="water-consent">
+          <input
+            type="checkbox"
+            id="water-consent"
+            name="Súhlas so spracovaním údajov"
+            value="Áno"
+            required>
+
+          <label for="water-consent">
+            Súhlasím so spracovaním osobných údajov na účely vybavenia
+            dopytu. Oboznámil/a som sa so
+            <a href="ochrana-osobnych-udajov.html" target="_blank" rel="noopener">
+              zásadami ochrany osobných údajov
+            </a>.
+          </label>
+        </div>
+
+        <div
+          class="water-form-status"
+          id="water-form-status"
+          role="status"
+          aria-live="polite">
+        </div>
+
+        <button
+          type="submit"
+          class="water-form-submit"
+          id="water-form-submit">
+          Odoslať dopyt
+        </button>
+      </form>
+    </div>
+  </div>
+
   <script src="script.js"></script>
+
+  <script>
+    (function () {
+      const modal = document.getElementById("water-modal");
+      const closeButton = document.getElementById("water-modal-close");
+      const form = document.getElementById("water-inquiry-form");
+      const packageInput = document.getElementById("water-package");
+      const priceInput = document.getElementById("water-price-input");
+      const statusBox = document.getElementById("water-form-status");
+      const submitButton = document.getElementById("water-form-submit");
+
+      let previousFocus = null;
+
+      function openModal(packageName, packagePrice) {
+        previousFocus = document.activeElement;
+
+        packageInput.value =
+          packageName || "Individuálny dopyt – IQ Cube ochrana pred únikom vody";
+
+        priceInput.value = packagePrice || "Podľa dohody";
+
+        statusBox.textContent = "";
+        statusBox.className = "water-form-status";
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        window.setTimeout(function () {
+          const firstField = document.getElementById("water-name");
+          if (firstField) firstField.focus();
+        }, 50);
+      }
+
+      function closeModal() {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+
+        if (previousFocus && typeof previousFocus.focus === "function") {
+          previousFocus.focus();
+        }
+      }
+
+      document.querySelectorAll(".water-inquiry").forEach(function (button) {
+        button.addEventListener("click", function () {
+          openModal(
+            button.getAttribute("data-package"),
+            button.getAttribute("data-price")
+          );
+        });
+      });
+
+      closeButton.addEventListener("click", closeModal);
+
+      modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && modal.classList.contains("is-open")) {
+          closeModal();
+        }
+      });
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        statusBox.textContent = "";
+        statusBox.className = "water-form-status";
+        submitButton.disabled = true;
+        submitButton.textContent = "Odosielam…";
+
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+            headers: {
+              Accept: "application/json"
+            }
+          });
+
+          const result = await response.json();
+
+          if (response.ok && result.success) {
+            statusBox.textContent =
+              "✓ Dopyt bol úspešne odoslaný. Ďakujeme za váš záujem. Ozveme sa vám.";
+
+            statusBox.className = "water-form-status is-visible success";
+
+            form.reset();
+
+            packageInput.value = "Dopyt odoslaný";
+            priceInput.value = "—";
+            submitButton.textContent = "Dopyt odoslaný";
+          } else {
+            throw new Error(
+              result.message || "Dopyt sa nepodarilo odoslať."
+            );
+          }
+        } catch (error) {
+          statusBox.textContent =
+            "Dopyt sa nepodarilo odoslať. Skúste to, prosím, znova alebo nás kontaktujte e-mailom na prologiqon@gmail.com.";
+
+          statusBox.className = "water-form-status is-visible error";
+          submitButton.disabled = false;
+          submitButton.textContent = "Skúsiť odoslať znova";
+        }
+      });
+    })();
+  </script>
 
   <script>
     (function () {
