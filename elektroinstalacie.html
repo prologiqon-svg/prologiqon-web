@@ -1,957 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071725">
-
-  <title>Elektroinštalácie v bytoch a domoch Martin, Turiec | PrologIQon</title>
-
-  <meta name="description" content="Elektroinštalácie v rodinných domoch a bytoch v Martine a regióne Turiec – nové rozvody, rekonštrukcie, rozvádzače a úpravy. Po dohode aj inde na Slovensku.">
-  <link rel="canonical" href="https://prologiqon.sk/elektroinstalacie.html">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="sk_SK">
-  <meta property="og:title" content="Elektroinštalácie v bytoch a domoch Martin, Turiec | PrologIQon">
-  <meta property="og:description" content="Nové elektroinštalácie, rekonštrukcie rozvodov a úpravy v bytoch a rodinných domoch. Martin, Turiec a okolie.">
-  <meta property="og:url" content="https://prologiqon.sk/elektroinstalacie.html">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Electrician",
-        "name": "PrologIQon",
-        "url": "https://prologiqon.sk/",
-        "telephone": "+421905897303",
-        "email": "prologiqon@gmail.com",
-        "description": "Elektroinštalácie v bytoch a rodinných domoch, novostavby, rekonštrukcie a úpravy elektrických rozvodov v Martine, regióne Turiec a okolí.",
-        "areaServed": [
-          { "@type": "City", "name": "Martin" },
-          { "@type": "City", "name": "Vrútky" },
-          { "@type": "AdministrativeArea", "name": "Okres Martin" },
-          { "@type": "AdministrativeArea", "name": "Turiec" }
-        ],
-        "knowsAbout": [
-          "Elektroinštalácie v bytoch",
-          "Elektroinštalácie v rodinných domoch",
-          "Rekonštrukcie elektroinštalácií",
-          "Elektrické rozvádzače"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Realizujete elektroinštalácie v novostavbách?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Áno. Realizujeme nové elektroinštalácie v rodinných domoch a bytoch. Rozsah prác a riešenie rozvodov dohodneme podľa projektu a požiadaviek objektu."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Vykonávate aj rekonštrukcie starých elektroinštalácií?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Áno. Zabezpečujeme rekonštrukcie a modernizáciu existujúcich elektrických rozvodov, ako aj úpravy a rozšírenia podľa potrieb domácnosti."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "V ktorých lokalitách pôsobí PrologIQon?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Elektroinštalačné práce ponúkame v Martine, regióne Turiec a okolí. Zákazky v ďalších častiach Slovenska realizujeme po dohode."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Koľko stojí elektroinštalácia v byte alebo rodinnom dome?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Orientačné ceny sú byt od 1 990 €, rodinný dom od 2 190 € a väčšie objekty individuálne. Konečná cena závisí od veľkosti objektu, počtu elektrických bodov, použitých materiálov a dohodnutého rozsahu prác."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-
-  <link rel="stylesheet" href="styles.css?v=2">
-
-  <style>
-    /* ROZBAĽOVACIA PONUKA SMART DOMÁCNOSŤ */
-    .electro-page .smart-nav-dropdown { position: relative; }
-
-    .electro-page .smart-nav-toggle {
-      appearance: none;
-      -webkit-appearance: none;
-      display: inline-block;
-      margin: 0;
-      padding: 0;
-      border: 0;
-      background: transparent;
-      color: #e3e8ed;
-      font: inherit;
-      text-decoration: none;
-      white-space: nowrap;
-      cursor: pointer;
-    }
-
-    .electro-page .smart-nav-toggle:hover {
-      color: #C5F35D;
-    }
-
-    .electro-page .smart-nav-toggle::after {
-      content: " ▾";
-      font-size: 12px;
-    }
-
-    .electro-page .smart-nav-toggle[aria-expanded="true"]::after {
-      content: " ▴";
-    }
-
-    .electro-page .smart-nav-submenu {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      z-index: 10000;
-      min-width: 245px;
-      padding: 8px;
-      margin-top: 10px;
-      background: #0d2031;
-      border: 1px solid rgba(197, 243, 93, 0.35);
-      border-radius: 8px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .electro-page .smart-nav-submenu[hidden] { display: none !important; }
-    .electro-page .smart-nav-submenu:not([hidden]) { display: flex; }
-
-    .electro-page .smart-nav-submenu a {
-      display: block;
-      padding: 11px 13px;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 14px;
-      line-height: 1.4;
-      border-radius: 5px;
-      white-space: nowrap;
-    }
-
-    .electro-page .smart-nav-submenu a:hover,
-    .electro-page .smart-nav-submenu a:focus {
-      background: rgba(197, 243, 93, 0.12);
-      color: #C5F35D;
-    }
-
-    @media (max-width: 768px) {
-      .electro-page .smart-nav-dropdown { width: 100%; }
-
-      .electro-page .smart-nav-toggle {
-        display: block;
-        width: 100%;
-        padding: 12px 0;
-        text-align: left;
-      }
-
-      .electro-page .smart-nav-submenu {
-        position: static;
-        min-width: 0;
-        width: 100%;
-        margin-top: 0;
-        margin-bottom: 8px;
-        box-sizing: border-box;
-        box-shadow: none;
-      }
-
-      .electro-page .smart-nav-submenu a { white-space: normal; }
-    }
-
-    /* ZAROVNANIE HORNÉHO MENU – IBA TÁTO STRÁNKA */
-    @media (min-width: 801px) {
-      .electro-page .site-header .nav {
-        display: flex;
-        align-items: center;
-      }
-
-      .electro-page .site-header .links {
-        margin-left: auto;
-        margin-right: 20px;
-      }
-
-      .electro-page .site-header .nav-call {
-        flex-shrink: 0;
-      }
-    }
-
-    /* HORNÁ FOTOGRAFIA – ELEKTRICKÝ ROZVÁDZAČ BEZ OSÔB */
-    .electro-page .hero-photo {
-      background:
-        linear-gradient(90deg, rgba(7,23,37,.88) 0%, rgba(7,23,37,.70) 42%, rgba(7,23,37,.38) 100%),
-        url("https://www.pradex.com.pl/files/gallery/87576/2236348323.jpg");
-      background-size: cover;
-      background-position: center center;
-    }
-
-    .electro-page .hero-inner {
-      position: relative;
-      z-index: 2;
-    }
-
-    .electro-page .electro-section {
-      padding: 76px 0;
-    }
-
-    .electro-page .electro-section-heading {
-      max-width: 760px;
-      margin: 0 auto 38px;
-      text-align: center;
-    }
-
-    .electro-page .electro-section-heading .eyebrow {
-      margin-bottom: 12px;
-    }
-
-    .electro-page .electro-section-heading h2 {
-      margin: 0 0 16px;
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: clamp(28px, 4vw, 40px);
-      line-height: 1.2;
-    }
-
-    .electro-page .electro-section-heading p {
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0;
-    }
-
-    .electro-page .electro-services {
-      background: var(--pale);
-    }
-
-    .electro-page .electro-services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .electro-page .electro-service-card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 8px 24px rgba(7,23,37,.05);
-    }
-
-    .electro-page .electro-service-number {
-      color: #718c32;
-      font-weight: 800;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .electro-page .electro-service-card h3 {
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: 21px;
-      margin: 0 0 12px;
-    }
-
-    .electro-page .electro-service-card p {
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0;
-    }
-
-    .electro-page .electro-approach {
-      background: #fff;
-    }
-
-    .electro-page .electro-approach-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .electro-page .electro-approach h2 {
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: clamp(27px, 4vw, 38px);
-      line-height: 1.2;
-      margin: 0 0 18px;
-    }
-
-    .electro-page .electro-approach p {
-      color: var(--muted);
-      line-height: 1.75;
-    }
-
-    .electro-page .electro-checklist {
-      list-style: none;
-      padding: 0;
-      margin: 24px 0 0;
-      display: grid;
-      gap: 14px;
-    }
-
-    .electro-page .electro-checklist li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      color: var(--ink);
-      line-height: 1.5;
-    }
-
-    .electro-page .electro-checklist li::before {
-      content: "✓";
-      display: inline-flex;
-      flex: 0 0 25px;
-      width: 25px;
-      height: 25px;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: var(--lime);
-      color: var(--navy);
-      font-weight: 800;
-    }
-
-    .electro-page .electro-approach-highlight {
-      background: var(--navy);
-      color: #fff;
-      padding: 34px;
-      border-radius: 18px;
-      box-shadow: 0 14px 34px rgba(7,23,37,.12);
-    }
-
-    /* SPODNÁ FOTOGRAFIA – ODLIŠNÁ OD VRCHNEJ */
-    .electro-page .electro-approach-image {
-      display: block;
-      width: 100%;
-      height: 205px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 12px;
-      margin-bottom: 25px;
-    }
-
-    .electro-page .electro-approach-highlight h3 {
-      color: var(--lime);
-      font-family: Manrope, sans-serif;
-      font-size: 23px;
-      margin: 0 0 14px;
-    }
-
-    .electro-page .electro-approach-highlight p {
-      color: rgba(255,255,255,.82);
-      margin: 0;
-    }
-
-    /* ORIENTAČNÉ CENY */
-    .electro-page .electro-pricing {
-      padding: 76px 0;
-      background: var(--pale);
-    }
-
-    .electro-page .electro-pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      align-items: stretch;
-    }
-
-    .electro-page .electro-price-card {
-      display: flex;
-      flex-direction: column;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 8px 24px rgba(7,23,37,.05);
-    }
-
-    .electro-page .electro-price-card.featured {
-      border: 2px solid var(--lime);
-      box-shadow: 0 12px 30px rgba(7,23,37,.09);
-    }
-
-    .electro-page .electro-price-icon {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: var(--lime);
-      color: var(--navy);
-      font-weight: 800;
-      margin-bottom: 20px;
-    }
-
-    .electro-page .electro-price-card h3 {
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: 23px;
-      margin: 0 0 12px;
-    }
-
-    .electro-page .electro-price-card > p {
-      color: var(--muted);
-      line-height: 1.7;
-      margin: 0 0 24px;
-      flex: 1;
-    }
-
-    .electro-page .electro-price {
-      padding: 18px 0;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 20px;
-    }
-
-    .electro-page .electro-price small {
-      display: block;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      margin-bottom: 7px;
-    }
-
-    .electro-page .electro-price strong {
-      display: block;
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: 23px;
-    }
-
-    .electro-page .electro-price-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      color: var(--ink);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .electro-page .electro-price-link span {
-      color: #718c32;
-      font-size: 22px;
-    }
-
-    .electro-page .electro-price-link:hover {
-      color: #718c32;
-    }
-
-    .electro-page .electro-price-note {
-      max-width: 850px;
-      margin: 28px auto 0;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.7;
-      text-align: center;
-    }
-
-    .electro-page .electro-contact-intro {
-      max-width: 700px;
-      margin-bottom: 28px;
-    }
-
-    /* ČASTÉ OTÁZKY – LOKÁLNE SEO */
-    .electro-page .electro-faq {
-      padding: 76px 0;
-      background: #fff;
-    }
-
-    .electro-page .electro-faq-list {
-      max-width: 900px;
-      margin: 0 auto;
-      display: grid;
-      gap: 14px;
-    }
-
-    .electro-page .electro-faq-item {
-      padding: 22px 24px;
-      background: var(--pale);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-    }
-
-    .electro-page .electro-faq-item h3 {
-      margin: 0 0 9px;
-      color: var(--ink);
-      font-family: Manrope, sans-serif;
-      font-size: 18px;
-      line-height: 1.4;
-    }
-
-    .electro-page .electro-faq-item p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .electro-page .electro-faq-item a {
-      color: #526b22;
-      font-weight: 700;
-    }
-
-    /* LIMETKOVÁ FARBA TELEFÓNU A E-MAILU */
-    .electro-page .contact-facts a,
-    .electro-page .contact-facts a:visited {
-      color: #C5F35D;
-    }
-
-    .electro-page .contact-facts a:hover {
-      color: #ffffff;
-    }
-
-    @media (max-width: 800px) {
-      .electro-page .electro-services-grid,
-      .electro-page .electro-pricing-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .electro-page .electro-approach-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .electro-page .electro-section,
-      .electro-page .electro-pricing {
-        padding: 54px 0;
-      }
-
-      .electro-page .electro-services-grid,
-      .electro-page .electro-pricing-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .electro-page .electro-service-card,
-      .electro-page .electro-price-card {
-        padding: 23px;
-      }
-
-      .electro-page .electro-approach-highlight {
-        padding: 26px;
-      }
-
-      .electro-page .electro-approach-image {
-        height: 180px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#526675">
+<link rel="canonical" href="https://prologiqon.sk/elektroinstalacie.html">
+
+<!-- Favicony -->
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=6">
+<link rel="shortcut icon" href="/favicon-32x32.png?v=6">
+
+<!-- SEO a Meta popis -->
+<meta name="description" content="Elektroinštalácie pre rodinné domy, novostavby a rekonštrukcie, zapojenie elektrických rozvádzačov a príprava na revíziu – Martin, Turiec a okolie. PrologIQon.">
+
+<!-- Open Graph / Sociálne siete -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:title" content="Elektroinštalácie a rozvádzače Martin a Turiec | PrologIQon">
+<meta property="og:description" content="Spoľahlivé elektroinštalácie na kľúč, rekonštrukcie rozvodov a prehľadné rozvádzače pre rodinné domy v regióne Martin a Turiec.">
+<meta property="og:url" content="https://prologiqon.sk/elektroinstalacie.html">
+<meta property="og:image" content="https://prologiqon.sk/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+
+<title>Elektroinštalácie a rozvádzače Martin a Turiec | PrologIQon</title>
+<link rel="stylesheet" href="styles.css?v=2">
+
+<style>
+/* Rozbaľovacie menu Smart domácnosť v navigácii */
+.nav-item.has-dropdown {
+  position: relative;
+}
+.nav-dropdown-trigger {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+}
+.nav-caret {
+  font-size: 0.75em;
+  transition: transform 0.2s ease;
+}
+.nav-item.has-dropdown.open .nav-caret {
+  transform: rotate(180deg);
+}
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 8px 0;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: #1b2228;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+.nav-item.has-dropdown.open .nav-dropdown-menu {
+  display: block;
+}
+.nav-dropdown-link {
+  display: block;
+  padding: 8px 16px;
+  color: #f4f6f8;
+  text-decoration: none;
+}
+.nav-dropdown-link:hover {
+  background: rgba(197, 243, 93, 0.12);
+  color: #C5F35D;
+}
+</style>
 </head>
-
-<body class="electro-page">
+<body>
 
 <header class="site-header">
-  <div class="wrap nav">
-
+  <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="PrologIQon – domov">
-      <img src="prologiqon%20logo%20final.png" alt="PrologIQon">
+      <img src="prologiqon%20logo%20final.png" alt="PrologIQon logo">
     </a>
 
-    <button class="menu" type="button" aria-label="Otvoriť menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+    <button class="nav-toggle" type="button" aria-label="Otvoriť menu" aria-expanded="false">
+      <span></span><span></span><span></span>
     </button>
 
-    <nav class="links">
-      <a href="index.html">Domov</a>
-      <a class="active" href="elektroinstalacie.html">Elektroinštalácie</a>
-      <a href="index.html#sluzby">Služby</a>
-      <a href="index.html#onas">O nás</a>
-      <a href="index.html#postup">Postup</a>
+    <nav class="site-nav" aria-label="Hlavná navigácia">
+      <a href="index.html#o-nas">O nás</a>
+      <a href="elektroinstalacie.html" aria-current="page">Elektroinštalácie</a>
 
-      <div class="smart-nav-dropdown">
-        <button
-          type="button"
-          class="smart-nav-toggle"
-          aria-expanded="false"
-          aria-controls="smart-nav-submenu"
-        >
-          Smart domácnosť
+      <div class="nav-item has-dropdown">
+        <button class="nav-dropdown-trigger" type="button" aria-expanded="false">
+          <span>Smart domácnosť</span>
+          <span class="nav-caret" aria-hidden="true">▾</span>
         </button>
-
-        <div class="smart-nav-submenu" id="smart-nav-submenu" hidden>
-          <a href="smart-domacnost.html">Prehľad Smart domácnosti</a>
-          <a href="smart-osvetlenie.html">Inteligentné osvetlenie</a>
-          <a href="smart-kamery.html">Zabezpečenie a kamery</a>
-          <a href="smart-unik-vody.html">Ochrana pred únikom vody</a>
-          <a href="smart-garaz.html">Inteligentná garáž</a>
+        <div class="nav-dropdown-menu" role="menu">
+          <a class="nav-dropdown-link" href="smart-domacnost.html" role="menuitem">Prehľad Smart domácnosti</a>
+          <a class="nav-dropdown-link" href="smart-osvetlenie.html" role="menuitem">Inteligentné osvetlenie</a>
+          <a class="nav-dropdown-link" href="smart-kamery.html" role="menuitem">Kamerové systémy</a>
+          <a class="nav-dropdown-link" href="smart-unik-vody.html" role="menuitem">Ochrana proti úniku vody</a>
+          <a class="nav-dropdown-link" href="smart-garaz.html" role="menuitem">Ovládanie garáže a brány</a>
         </div>
       </div>
 
-      <a href="#kontakt">Kontakt</a>
+      <a href="index.html#postup">Postup</a>
+      <a href="index.html#kontakt" class="nav-cta">Nezáväzný dopyt</a>
     </nav>
-
-    <a class="nav-call" href="#kontakt">Kontaktujte nás</a>
-
   </div>
 </header>
 
 <main>
-
-  <section class="hero electro-hero" id="domov">
-    <div class="hero-photo" role="img" aria-label="Elektrický rozvádzač v modernom objekte"></div>
-    <div class="hero-shade"></div>
-
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <div class="eyebrow">ELEKTROINŠTALÁCIE · MARTIN, TURIEC A OKOLIE</div>
-
-        <h1>Elektroinštalácie v bytoch a rodinných domoch</h1>
-
-        <p>
-          PrologIQon zabezpečuje realizáciu nových elektroinštalácií,
-          rekonštrukcie, rozvádzače a úpravy existujúcich elektrických rozvodov.
-          Pôsobíme v Martine a regióne Turiec, po dohode aj v ďalších častiach Slovenska.
-        </p>
-
-        <a href="#kontakt" class="btn">Nezáväzne nás kontaktujte</a>
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">Elektroinštalácie • Rozvádzače • Martin a Turiec</p>
+      <h1>Elektroinštalácie na mieru pre domy, novostavby a rekonštrukcie</h1>
+      <p class="lead">Navrhneme a zrealizujeme bezpečné, prehľadné a dlhodobo spoľahlivé elektrické rozvody v regióne Martin, Vrútky, Turčianske Teplice a okolí.</p>
+      <div class="hero-actions">
+        <a href="index.html#kontakt" class="btn btn-primary">Vyžiadať cenovú ponuku</a>
+        <a href="tel:+421905897303" class="btn btn-secondary">Zavolať: +421 905 897 303</a>
       </div>
     </div>
   </section>
 
-  <section class="electro-section electro-services" id="sluzby">
-    <div class="wrap">
-
-      <div class="electro-section-heading">
-        <div class="eyebrow">NAŠE SLUŽBY</div>
-        <h2>Elektroinštalácie podľa potrieb vášho bývania</h2>
-        <p>
-          PrologIQon realizuje nové elektroinštalácie, rekonštrukcie
-          aj úpravy existujúcich rozvodov v bytoch a rodinných domoch.
-          Hlavnou oblasťou pôsobenia je Martin, Turiec a okolie.
-          Zákazky v ďalších častiach Slovenska realizujeme po dohode.
-        </p>
-      </div>
-
-      <div class="electro-services-grid">
-        <article class="electro-service-card">
-          <div class="electro-service-number">01</div>
-          <h3>Novostavby</h3>
-          <p>
-            Elektroinštalácie v nových rodinných domoch a bytoch.
-            Návrh a realizácia rozvodov podľa požiadaviek projektu
-            a budúceho využívania priestoru.
-          </p>
+  <section class="section">
+    <div class="container">
+      <h2>Čo v rámci elektroinštalácií riešime</h2>
+      <div class="services-grid">
+        <article class="service">
+          <h3>Novostavby rodinných domov</h3>
+          <p>Kompletné silnoprúdové a dátové rozvody, príprava na osvetlenie, kuchynskú linku, exteriér, nabíjanie či smart prvky podľa projektu a reálnych potrieb domácnosti.</p>
         </article>
 
-        <article class="electro-service-card">
-          <div class="electro-service-number">02</div>
-          <h3>Rekonštrukcie</h3>
-          <p>
-            Výmena starých elektrických rozvodov, modernizácia
-            elektroinštalácie a prispôsobenie existujúcich priestorov
-            súčasným požiadavkám.
-          </p>
+        <article class="service">
+          <h3>Rekonštrukcie bytov a starších domov</h3>
+          <p>Bezpečná výmena dožívajúcich rozvodov, doplnenie chýbajúcich okruhov, prepäťovej ochrany a prúdových chráničov pre bezproblémovú každodennú prevádzku.</p>
         </article>
 
-        <article class="electro-service-card">
-          <div class="electro-service-number">03</div>
-          <h3>Úpravy a rozšírenia</h3>
-          <p>
-            Doplnenie zásuviek, svetelných okruhov, rozvádzačov a ďalších
-            elektrických bodov. Úpravy existujúcej inštalácie
-            podľa potrieb domácnosti.
-          </p>
+        <article class="service">
+          <h3>Elektrické rozvádzače a príprava na revíziu</h3>
+          <p>Prehľadné a čisto zapojené domové aj podružné rozvádzače s jasným značením okruhov, kvalitnými komponentmi a dôrazom na bezpečnosť a jednoduchý servis.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="electro-section electro-approach" id="pristup">
-    <div class="wrap electro-approach-grid">
-
-      <div>
-        <div class="eyebrow">PROLOGIQON</div>
-
-        <h2>Odborný a zodpovedný prístup</h2>
-
-        <p>
-          Elektroinštalácia je dôležitou súčasťou každého domu
-          a bytu. Pri realizácii v Martine a okolí kladieme dôraz na bezpečnosť,
-          funkčnosť a kvalitné vyhotovenie.
-        </p>
-
-        <ul class="electro-checklist">
-          <li>Dôraz na kvalitu a bezpečnosť</li>
-          <li>Komunikácia a jasný rozsah prác</li>
-          <li>Riešenia podľa potrieb projektu</li>
-          <li>Individuálny prístup ku každému objektu</li>
-        </ul>
-      </div>
-
-      <div class="electro-approach-highlight">
-        <img
-          class="electro-approach-image"
-          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85"
-          alt="Elektroinštalačné práce a technické riešenia"
-          loading="lazy"
-        >
-
-        <h3>Riešenie pre váš domov</h3>
-        <p>
-          Či ide o novostavbu, rekonštrukciu alebo menšiu úpravu
-          existujúcich rozvodov, najskôr si prejdeme vaše požiadavky
-          a dohodneme vhodný rozsah prác.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="electro-pricing" id="ceny">
-    <div class="wrap">
-
-      <div class="electro-section-heading">
-        <div class="eyebrow">CENOVÁ KALKULÁCIA</div>
-        <h2>Koľko stojí elektroinštalácia?</h2>
-        <p>
-          Každý objekt má iný rozsah a požiadavky. Preto cenu
-          stanovujeme individuálne podľa veľkosti objektu,
-          počtu elektrických bodov a rozsahu realizácie.
-        </p>
-      </div>
-
-      <div class="electro-pricing-grid">
-
-        <article class="electro-price-card">
-          <div class="electro-price-icon">01</div>
-          <h3>Byt</h3>
-          <p>
-            Elektroinštalácie v bytoch, novostavbách
-            a pri rekonštrukciách existujúcich rozvodov.
-          </p>
-          <div class="electro-price">
-            <small>CENA OD</small>
-            <strong>1 990 €</strong>
-          </div>
-          <a href="#kontakt" class="electro-price-link">
-            Nezáväzne sa informovať <span>→</span>
-          </a>
-        </article>
-
-        <article class="electro-price-card featured">
-          <div class="electro-price-icon">02</div>
-          <h3>Rodinný dom</h3>
-          <p>
-            Elektroinštalácie v rodinných domoch,
-            od nových rozvodov až po kompletnú realizáciu.
-          </p>
-          <div class="electro-price">
-            <small>CENA OD</small>
-            <strong>2 190 €</strong>
-          </div>
-          <a href="#kontakt" class="electro-price-link">
-            Nezáväzne sa informovať <span>→</span>
-          </a>
-        </article>
-
-        <article class="electro-price-card">
-          <div class="electro-price-icon">03</div>
-          <h3>Väčší objekt</h3>
-          <p>
-            Rozsiahlejšie elektroinštalácie a individuálne
-            riešenia podľa charakteru a požiadaviek objektu.
-          </p>
-          <div class="electro-price">
-            <small>CENA</small>
-            <strong>Individuálne</strong>
-          </div>
-          <a href="#kontakt" class="electro-price-link">
-            Požiadať o cenovú ponuku <span>→</span>
-          </a>
-        </article>
-
-      </div>
-
-      <p class="electro-price-note">
-        Uvedené ceny sú orientačné. Konečná cena závisí od
-        veľkosti objektu, počtu elektrických bodov, použitých
-        materiálov a dohodnutého rozsahu prác.
-      </p>
-
-    </div>
-  </section>
-
-  <section class="electro-faq" id="casto-kladene-otazky">
-    <div class="wrap">
-      <div class="electro-section-heading">
-        <div class="eyebrow">ČASTÉ OTÁZKY</div>
-        <h2>Elektroinštalácie – otázky a odpovede</h2>
-        <p>
-          Základné informácie o elektroinštalačných prácach v Martine a regióne Turiec.
-          Ak potrebujete konkrétnu cenovú ponuku, kontaktujte nás.
-        </p>
-      </div>
-
-      <div class="electro-faq-list">
-        <article class="electro-faq-item">
-          <h3>Realizujete elektroinštalácie v novostavbách?</h3>
-          <p>
-            Áno. Realizujeme nové elektroinštalácie v rodinných domoch a bytoch.
-            Rozsah prác a riešenie rozvodov dohodneme podľa projektu a požiadaviek objektu.
-          </p>
-        </article>
-
-        <article class="electro-faq-item">
-          <h3>Vykonávate aj rekonštrukcie starých elektroinštalácií?</h3>
-          <p>
-            Áno. Zabezpečujeme rekonštrukcie a modernizáciu existujúcich elektrických rozvodov,
-            ako aj úpravy a rozšírenia podľa potrieb domácnosti.
-          </p>
-        </article>
-
-        <article class="electro-faq-item">
-          <h3>V ktorých lokalitách pôsobí PrologIQon?</h3>
-          <p>
-            Elektroinštalačné práce ponúkame v Martine, regióne Turiec a okolí.
-            Zákazky v ďalších častiach Slovenska realizujeme po dohode.
-          </p>
-        </article>
-
-        <article class="electro-faq-item">
-          <h3>Koľko stojí elektroinštalácia v byte alebo rodinnom dome?</h3>
-          <p>
-            Orientačné ceny sú uvedené vyššie na tejto stránke.
-            Konečná cena závisí od veľkosti objektu, počtu elektrických bodov,
-            použitých materiálov a dohodnutého rozsahu prác.
-          </p>
-        </article>
-
-        <article class="electro-faq-item">
-          <h3>Zabezpečujete aj smart domácnosť a kamerové systémy?</h3>
-          <p>
-            Áno. Okrem elektroinštalácií sa venujeme aj riešeniam pre
-            <a href="smart-domacnost.html">inteligentnú domácnosť</a>
-            a <a href="smart-kamery.html">zabezpečenie a kamerové systémy</a>.
-          </p>
-        </article>
-
-        <article class="electro-faq-item">
-          <h3>Ako si môžem vyžiadať cenovú ponuku?</h3>
-          <p>
-            Použite kontaktný formulár na tejto stránke alebo nám zavolajte
-            na <a href="tel:+421905897303">+421 905 897 303</a>.
-            Opíšte objekt a požadovaný rozsah prác; následne sa dohodneme na ďalšom postupe.
-          </p>
-        </article>
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Na čom pri montáži trváme</h2>
+      <ol class="steps-list">
+        <li><strong>Prehľadnosť v rozvádzači:</strong> Logické rozdelenie okruhov, čisté vedenie vodičov a popis, v ktorom sa vyznáte aj o niekoľko rokov.</li>
+        <li><strong>Rezerva pre budúce potreby:</strong> Myslíme na ďalšie spotrebiče, exteriérové rozvody alebo smart doplnky bez zbytočného búrania.</li>
+        <li><strong>Spoľahlivá komunikácia v regióne Turiec:</strong> Jasná dohoda o termínoch, rozsahu prác a ústretový prístup od prvej konzultácie.</li>
+      </ol>
+      <div class="hero-actions">
+        <a href="index.html#kontakt" class="btn btn-primary">Nezáväzne naceniť elektroinštaláciu</a>
       </div>
     </div>
   </section>
-
-  <section class="contact" id="kontakt">
-    <div class="wrap">
-
-      <div class="contact-grid">
-
-        <div>
-          <div class="eyebrow">KONTAKT</div>
-
-          <h2>Plánujete elektroinštaláciu?</h2>
-
-          <p class="electro-contact-intro">
-            Napíšte nám, o aký objekt a rozsah prác máte záujem.
-            Ozveme sa vám a preberieme možnosti realizácie.
-            Pôsobíme v Martine, regióne Turiec a okolí, po dohode aj v ďalších častiach Slovenska.
-          </p>
-
-          <div class="contact-facts">
-            <p>
-              <strong>Telefón</strong><br>
-              <a href="tel:+421905897303">+421 905 897 303</a>
-            </p>
-
-            <p>
-              <strong>E-mail</strong><br>
-              <a href="mailto:prologiqon@gmail.com">prologiqon@gmail.com</a>
-            </p>
-
-            <p>
-              <strong>Pôsobnosť</strong><br>
-              Martin, Turiec a okolie · po dohode aj ďalšie časti Slovenska
-            </p>
-          </div>
-        </div>
-
-        <form id="contact-form">
-          <input type="hidden" name="access_key" value="d778e264-7744-4181-adea-b26a5d6d48b6">
-          <input type="hidden" name="subject" value="Dopyt – Elektroinštalácie PrologIQon">
-          <input type="hidden" name="from_name" value="Web PrologIQon">
-
-          <label for="name">Meno</label>
-          <input type="text" id="name" name="name" placeholder="Vaše meno" required>
-
-          <label for="reply">E-mail alebo telefón</label>
-          <input type="text" id="reply" name="reply" placeholder="Ako vás môžeme kontaktovať?" required>
-
-          <label for="kind">O akú službu máte záujem?</label>
-          <select id="kind" name="kind" required>
-            <option value="">Vyberte možnosť</option>
-            <option value="Elektroinštalácia v byte">Elektroinštalácia v byte</option>
-            <option value="Elektroinštalácia v rodinnom dome">Elektroinštalácia v rodinnom dome</option>
-            <option value="Rekonštrukcia elektroinštalácie">Rekonštrukcia elektroinštalácie</option>
-            <option value="Úprava alebo rozšírenie elektroinštalácie">Úprava alebo rozšírenie elektroinštalácie</option>
-            <option value="Iné">Iné</option>
-          </select>
-
-          <label for="message">Správa</label>
-          <textarea id="message" name="message" rows="5" placeholder="Stručne opíšte lokalitu a čo potrebujete..." required></textarea>
-
-          <button type="submit" class="btn">Odoslať dopyt</button>
-          <p id="form-note" class="form-note"></p>
-        </form>
-
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-
-    <div class="footer-logo">
-      <a href="index.html">
-        <img src="prologiqon%20logo%20final%20web.png" alt="PrologIQon">
-      </a>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="prologiqon%20logo%20final%20web.png" alt="PrologIQon">
+      <p>Elektroinštalácie, kamery, zabezpečenie a smart domácnosť • Martin a Turiec</p>
     </div>
-
-    <p>
-      Elektroinštalácie, zabezpečovacie a kamerové systémy.
-      Martin, Turiec a okolie, po dohode aj ďalšie časti Slovenska.
-    </p>
-
-    <p>
-      <a href="mailto:prologiqon@gmail.com">prologiqon@gmail.com</a>
-      ·
-      <a href="tel:+421905897303">+421 905 897 303</a>
-      ·
+    <div class="footer-links">
+      <a href="index.html">Úvod</a>
+      <a href="smart-domacnost.html">Smart domácnosť</a>
+      <a href="smart-kamery.html">Kamerové systémy</a>
       <a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
-    </p>
-
-    <p class="footer-copy">© PrologIQon</p>
-
+    </div>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var navToggle = document.querySelector('.nav-toggle');
+  var siteNav = document.querySelector('.site-nav');
+
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function () {
+      var expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      siteNav.classList.toggle('is-open', !expanded);
+    });
+  }
+
+  document.querySelectorAll('.nav-item.has-dropdown').forEach(function (item) {
+    var trigger = item.querySelector('.nav-dropdown-trigger');
+    if (!trigger) return;
+
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.nav-item.has-dropdown.open').forEach(function (other) {
+        if (other !== item) {
+          other.classList.remove('open');
+          var otherBtn = other.querySelector('.nav-dropdown-trigger');
+          if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      trigger.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.nav-item.has-dropdown')) {
+      document.querySelectorAll('.nav-item.has-dropdown.open').forEach(function (item) {
+        item.classList.remove('open');
+        var btn = item.querySelector('.nav-dropdown-trigger');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+  });
+});
+</script>
 
 </body>
 </html>
