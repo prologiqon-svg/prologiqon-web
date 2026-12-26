@@ -16,6 +16,25 @@
 <link rel="stylesheet" href="styles.css?v=2">
 
 <style>
+/* Nastavenie novej fotografie v hero sekcii s prechodom do tmavej pre čitateľnosť textu */
+.hero-photo {
+  background-image: url('my_file_f652f1_backup.jpg');
+  background-position: center 30%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Tmavý filter cez fotku pre bezproblémovú čitateľnosť bieleho a zeleného textu */
+.hero-shade {
+  background: linear-gradient(to right, rgba(13, 26, 38, 0.92) 0%, rgba(13, 26, 38, 0.78) 50%, rgba(13, 26, 38, 0.45) 100%);
+}
+
+@media (max-width: 768px) {
+  .hero-shade {
+    background: linear-gradient(to bottom, rgba(13, 26, 38, 0.95) 0%, rgba(13, 26, 38, 0.82) 100%);
+  }
+}
+
 /* Jednotné SVG piktogramy v sekcii Služby */
 .service .line-icon {
   display: flex;
@@ -184,7 +203,7 @@
 
 <main>
 <section class="hero" id="domov">
-  <div class="hero-photo" role="img" aria-label="Drobné elektroinštalácie – zásuvky s ochranným kolíkom, vypínače, svetlá a varné dosky"></div>
+  <div class="hero-photo" role="img" aria-label="Elektrikár pri montáži drobných inštalácií v domácnosti"></div>
   <div class="hero-shade"></div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
@@ -210,7 +229,7 @@
           <circle cx="12" cy="9" r="1.2"/>
         </svg>
       </div>
-      <h2>Zásuvky</h2>
+      <h2>Zásuvky s kolíkom (typ E)</h2>
       <p>Montáž a výmena zásuviek, viacnásobných rámikov a zásuviek pre kuchyňu či exteriér.</p>
       <a href="#kontakt">Mám záujem <b>→</b></a>
     </article>
@@ -333,7 +352,7 @@
 
       <label for="kind">O akú službu máte záujem?</label>
       <select id="kind" name="kind">
-        <option>Zásuvky</option>
+        <option>Zásuvky s kolíkom (typ E)</option>
         <option>Vypínače</option>
         <option>Montáž osvetlenia</option>
         <option>Varná doska</option>
