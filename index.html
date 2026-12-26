@@ -1,247 +1,430 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Drobné elektroinštalácie | PrologIQon — Martin a Turiec</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#526675">
+<link rel="canonical" href="https://prologiqon.sk/">
+<link rel="icon" type="image/png" sizes="32x32" href="https://prologiqon.sk/favicon-32x32.png?v=3">
+<meta name="description" content="Elektroinštalácie, elektrické rozvádzače, kamerové a zabezpečovacie systémy a smart domácnosť – Martin, Turiec a okolie. Nezáväzná obhliadka a cenová ponuka od PrologIQon.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:title" content="Elektroinštalácie, kamery a smart domácnosť Martin | PrologIQon">
+<meta property="og:description" content="Kompletné elektroinštalácie pre novostavby a rekonštrukcie, kamerové a zabezpečovacie systémy v Martine a okolí.">
+<meta property="og:url" content="https://prologiqon.sk/">
+<title>Elektroinštalácie, kamery a smart domácnosť Martin | PrologIQon</title>
+<link rel="stylesheet" href="styles.css?v=2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "PrologIQon",
+  "url": "https://prologiqon.sk/",
+  "telephone": "+421905897303",
+  "email": "prologiqon@gmail.com",
+  "areaServed": [
+    { "@type": "City", "name": "Martin" },
+    { "@type": "City", "name": "Vrútky" },
+    { "@type": "City", "name": "Turčianske Teplice" },
+    { "@type": "AdministrativeArea", "name": "Okres Martin" },
+    { "@type": "AdministrativeArea", "name": "Turiec" }
+  ],
+  "knowsAbout": [
+    "Elektroinštalácie",
+    "Elektrické rozvádzače",
+    "Kamerové systémy",
+    "Zabezpečovacie systémy",
+    "Smart domácnosť",
+    "Inteligentné osvetlenie"
+  ]
+}
+</script>
+
+<style>
+/* Jednotné SVG piktogramy v sekcii Služby */
+.service .line-icon {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 48px;
+  margin-bottom: 18px;
+  color: #C5F35D;
+}
+.service .line-icon svg {
+  display: block;
+  width: 36px;
+  height: 36px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ROZBAĽOVACIA PONUKA SMART DOMÁCNOSŤ */
+.smart-nav-dropdown {
+  position: relative;
+}
+
+.smart-nav-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #e3e8ed;
+  font: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.smart-nav-toggle:hover {
+  color: #C5F35D;
+}
+
+.smart-nav-toggle::after {
+  content: " ▾";
+  font-size: 12px;
+}
+
+.smart-nav-toggle[aria-expanded="true"]::after {
+  content: " ▴";
+}
+
+.smart-nav-submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10000;
+  min-width: 245px;
+  padding: 8px;
+  margin-top: 10px;
+  background: #0d2031;
+  border: 1px solid rgba(197, 243, 93, 0.35);
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  flex-direction: column;
+  gap: 2px;
+}
+
+.smart-nav-submenu[hidden] {
+  display: none !important;
+}
+
+.smart-nav-submenu:not([hidden]) {
+  display: flex;
+}
+
+.smart-nav-submenu a {
+  display: block;
+  padding: 11px 13px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.4;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+.smart-nav-submenu a:hover,
+.smart-nav-submenu a:focus {
+  background: rgba(197, 243, 93, 0.12);
+  color: #C5F35D;
+}
+
+@media (max-width: 768px) {
+  .smart-nav-dropdown {
+    width: 100%;
+  }
+
+  .smart-nav-toggle {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    text-align: left;
+  }
+
+  .smart-nav-submenu {
+    position: static;
+    min-width: 0;
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    box-shadow: none;
+  }
+
+  .smart-nav-submenu a {
+    white-space: normal;
+  }
+}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="index.html#domov">
-        <img src="logo.png" alt="PrologIQon" />
-      </a>
-      <button class="menu" type="button" aria-label="Otvoriť menu" aria-expanded="false">
-        <i></i><i></i><i></i>
-      </button>
-      <nav class="links" aria-label="Hlavná navigácia">
-        <a href="index.html#domov">Domov</a>
-        <a class="active" href="drobne-elektroinstalacie.html">Drobné elektroinštalácie</a>
-        <a href="index.html#o-nas">O nás</a>
-        <a href="#dopyt">Kontakt</a>
-        <a class="nav-call" href="tel:+421900000000">Zavolať <b>→</b></a>
-      </nav>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#domov">
+      <img src="prologiqon%20logo%20final.png" alt="PrologIQon – elektroinštalácie a smart technológie">
+    </a>
+    <button class="menu" aria-label="Otvoriť menu" aria-expanded="false">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="links">
+      <a class="active" href="#domov">Domov</a>
+      <a href="elektroinstalacie.html">Elektroinštalácie</a>
+      <a href="#sluzby">Služby</a>
+      <a href="#onas">O nás</a>
+      <a href="#postup">Postup</a>
+
+      <div class="smart-nav-dropdown">
+        <button
+          type="button"
+          class="smart-nav-toggle"
+          aria-expanded="false"
+          aria-controls="smart-nav-submenu"
+        >
+          Smart domácnosť
+        </button>
+
+        <div class="smart-nav-submenu" id="smart-nav-submenu" hidden>
+          <a href="smart-domacnost.html">Prehľad Smart domácnosti</a>
+          <a href="smart-osvetlenie.html">Inteligentné osvetlenie</a>
+          <a href="smart-kamery.html">Zabezpečenie a kamery</a>
+          <a href="smart-unik-vody.html">Ochrana pred únikom vody</a>
+          <a href="smart-garaz.html">Inteligentná garáž</a>
+        </div>
+      </div>
+
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-call" href="#kontakt">Kontaktujte nás <b>↗</b></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="domov">
+  <div class="hero-photo" role="img" aria-label="Moderný rodinný dom večer s inteligentným osvetlením"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> ELEKTROINŠTALÁCIE A TECHNOLÓGIE • MARTIN A OKOLIE</div>
+      <h1>Elektroinštalácie, kamerové systémy a <em>smart domácnosť.</em></h1>
+      <p>Kompletné elektroinštalácie pre rodinné domy, byty a prevádzky v Martine a Turci. Elektrické rozvádzače, zabezpečenie, kamery aj inteligentné ovládanie na mieru.</p>
+      <a class="btn" href="#kontakt">Nezáväzná cenová ponuka <b>→</b></a>
     </div>
-  </header>
-
-  <main>
-    <section class="hero reveal">
-      <div class="hero-photo"></div>
-      <div class="hero-shade"></div>
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow"><span></span>DROBNÉ ELEKTROINŠTALÁCIE • MARTIN A TURIEC</div>
-          <h1>Zapájame zásuvky, vypínače aj <em>varné dosky</em></h1>
-          <p>
-            Rýchle, čisté a bezpečné montáže v bytoch, domoch a prevádzkach bez zbytočného búrania.
-            Normované zapojenie, kontrola ochranných vodičov a odskúšanie pred odovzdaním.
-          </p>
-          <a class="btn" href="#dopyt">Objednať montáž <b>→</b></a>
-        </div>
-        <div class="hero-side">
-          <div class="handwritten">Rýchlo a čisto<span></span></div>
-        </div>
+    <div class="hero-side">
+      <div class="camera">
+        <div class="camera-lens"></div>
+        <div class="camera-body"></div>
+        <div class="camera-arm"></div>
       </div>
-    </section>
+      <div class="handwritten">Turn Intelligence On<span></span></div>
+    </div>
+  </div>
+</section>
 
-    <section class="service-strip reveal">
-      <div class="wrap service-grid">
-        <article class="service">
-          <div class="line-icon">⚡</div>
-          <h2>Zásuvky s kolíkom</h2>
-          <p>Výmena a montáž slovenských zásuviek (typ E s ochranným kolíkom, 230 V / 400 V).</p>
-          <a href="#rozsah">Pozrieť rozsah <b>→</b></a>
-        </article>
-        <article class="service">
-          <div class="line-icon">◐</div>
-          <h2>Vypínače</h2>
-          <p>Klasické, sériové, schodiskové a krížové vypínače, stmievače a viacnásobné rámiky.</p>
-          <a href="#rozsah">Pozrieť rozsah <b>→</b></a>
-        </article>
-        <article class="service">
-          <div class="line-icon">◉</div>
-          <h2>Varné dosky</h2>
-          <p>Odborné pripojenie indukčných a sklokeramických dosiek podľa schémy výrobcu.</p>
-          <a href="#rozsah">Pozrieť rozsah <b>→</b></a>
-        </article>
-        <article class="service">
-          <div class="line-icon">✓</div>
-          <h2>Kontrola istenia</h2>
-          <p>Overenie prierezu vodičov, funkčnosti ochranného kolíka a dotiahnutia svoriek.</p>
-          <a href="#postup">Ako postupujeme <b>→</b></a>
-        </article>
+<section class="service-strip" id="sluzby">
+  <div class="wrap service-grid">
+    <article class="service">
+      <div class="line-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M13 2 4.5 13h6l-.5 9L19.5 10h-6L13 2Z"/>
+        </svg>
       </div>
-    </section>
-
-    <section class="scope reveal" id="rozsah">
-      <div class="wrap">
-        <div class="eyebrow dark"><span></span>ROZSAH PRÁC</div>
-        <h2>Čo najčastejšie <em>zapájame</em></h2>
-
-        <div class="scope-grid">
-          <article class="scope-card reveal">
-            <img
-              src="assets/zasuvka-kolik-sk.jpg"
-              alt="Montáž a výmena slovenskej zásuvky s ochranným kolíkom (typ E, 230 V)"
-              loading="lazy"
-            />
-            <h3>Zásuvky (typ E s kolíkom, 230 V / 400 V)</h3>
-            <p>
-              Výmena starých zásuviek za certifikované slovenské zásuvky s ochranným uzemňovacím kolíkom (typ E, nie Schuko). Viacnásobné rámiky, kuchynské linky a exteriérové zásuvky IP44. Dôraz na zapojenie fázového vodiča vľavo a spoľahlivosť ochranného kolíka.
-            </p>
-          </article>
-
-          <article class="scope-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80"
-              alt="Montáž vypínačov a ovládacích prvkov"
-              loading="lazy"
-            />
-            <h3>Vypínače a ovládanie</h3>
-            <p>
-              Jednopólové, sériové (luster), schodiskové a krížové vypínače, stmievače, príprava na smart moduly a presné vodorovné lícovanie v rámikoch.
-            </p>
-          </article>
-
-          <article class="scope-card reveal">
-            <img
-              src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
-              alt="Pripojenie indukčnej a sklokeramickej varnej dosky"
-              loading="lazy"
-            />
-            <h3>Varné dosky a spotrebiče</h3>
-            <p>
-              Pripojenie indukčných, sklokeramických a elektrických dosiek (1-fázovo 230 V aj 3-fázovo 400 V podľa schémy výrobcu), kontrola správneho istenia prívodu, prierezu vodičov a skúška chodu.
-            </p>
-          </article>
-        </div>
-
-        <div class="scope-note">
-          <strong>Poznámka k záruke:</strong> Ak výrobca varnej dosky vyžaduje pečiatku a zápis revízneho technika alebo oprávnenej osoby do záručného listu pre platnosť záruky, dajte nám to vedieť vopred — zápis vykonáme priamo na mieste.
-        </div>
+      <h2>Elektroinštalácie a rozvádzače</h2>
+      <p>Kompletné elektrické rozvody, prípojky, zapojenie rozvádzačov, osvetlenie a príprava k revízii pre domy aj prevádzky.</p>
+      <a href="elektroinstalacie.html">Detail služby <b>→</b></a>
+    </article>
+    <article class="service">
+      <div class="line-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
       </div>
-    </section>
-
-    <section class="steps reveal" id="postup">
-      <div class="wrap">
-        <div class="eyebrow"><span></span>POSTUP SPOLUPRÁCE</div>
-        <h2>Ako prebieha montáž</h2>
-        <div class="steps-grid">
-          <article class="reveal">
-            <div class="step-number">1</div>
-            <h3>Dopyt a fotka</h3>
-            <p>Pošlete typ spotrebiča, zásuviek alebo vypínačov a fotku súčasného stavu.</p>
-          </article>
-          <article class="reveal">
-            <div class="step-number">2</div>
-            <h3>Dohoda termínu</h3>
-            <p>Potvrdíme rozsah, potrebný materiál a čas príchodu v regióne Martin a Turiec.</p>
-          </article>
-          <article class="reveal">
-            <div class="step-number">3</div>
-            <h3>Odborné zapojenie</h3>
-            <p>Odpojíme okruh, vykonáme montáž, dotiahneme svorky a overíme bezpečnosť.</p>
-          </article>
-          <article class="reveal">
-            <div class="step-number">4</div>
-            <h3>Skúška a odovzdanie</h3>
-            <p>Všetko odskúšame pred vami a zanecháme pracovisko čisté.</p>
-          </article>
-        </div>
+      <h2>Zabezpečovacie a kamerové systémy</h2>
+      <p>Spoľahlivé alarmy a kamerový dohľad s prístupom z mobilu, navrhnuté presne podľa dispozície objektu.</p>
+      <a href="smart-kamery.html">Detail služby <b>→</b></a>
+    </article>
+    <article class="service">
+      <div class="line-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="m3 10 9-7 9 7"/>
+          <path d="M5 9v12h14V9"/>
+          <path d="M9 21v-7h6v7"/>
+        </svg>
       </div>
-    </section>
+      <h2>Smart domácnosť</h2>
+      <p>Inteligentné osvetlenie, ovládanie garážovej brány a ochrana pred únikom vody pre moderné a bezpečné bývanie.</p>
+      <a href="smart-domacnost.html">Prehľad riešení <b>→</b></a>
+    </article>
+    <article class="service">
+      <div class="line-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M2 8a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8Z"/>
+          <path d="m17 10 5-3v10l-5-3"/>
+          <circle cx="9.5" cy="12" r="3"/>
+        </svg>
+      </div>
+      <h2>Rekonštrukcie a novostavby</h2>
+      <p>Realizácia elektroinštalácií v Martine a okolí od prvotnej obhliadky až po bezpečné odovzdanie diela.</p>
+      <a href="#kontakt">Vyžiadať ponuku <b>→</b></a>
+    </article>
+  </div>
+</section>
 
-    <section class="contact reveal" id="dopyt">
-      <div class="wrap contact-grid">
+<section class="about" id="onas">
+  <div class="wrap about-grid">
+    <div class="work-photo">
+      <div class="photo-label">DETAILY, NA KTORÝCH ZÁLEŽÍ <span>PROLOGIQON / 01</span></div>
+      <div class="electric-panel">
+        <div class="panel-top"><span>POWER / CONTROL</span><i></i></div>
+        <div class="panel-row">
+          <b></b><b></b><b></b><b></b><b></b><b></b>
+        </div>
+        <div class="panel-wires"><i></i><i></i><i></i><i></i></div>
+        <div class="panel-bottom">DISTRIBUTION SYSTEM</div>
+      </div>
+    </div>
+    <div class="about-copy">
+      <div class="eyebrow dark"><span></span> PREČO PROLOGIQON?</div>
+      <h2>Spoľahlivosť, kvalita,<br><em>moderné riešenia.</em></h2>
+      <p>Sústredíme sa na pochopenie zadania, funkčné technické riešenia a precízne vyhotovenie dohodnutých prác v Martine a celom regióne Turiec. Každý projekt si zaslúži individuálny prístup.</p>
+      <ul>
+        <li>Odborný a zodpovedný prístup</li>
+        <li>Dôraz na kvalitu a bezpečnosť rozvodov</li>
+        <li>Jasná komunikácia a vopred dohodnutý rozsah prác</li>
+        <li>Riešenia na mieru pre novostavby aj rekonštrukcie</li>
+      </ul>
+    </div>
+    <blockquote>
+      <span>“</span>
+      <p>Dobrá inštalácia sa začína dobrým premýšľaním.</p>
+      <cite>PrologIQon</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="steps" id="postup">
+  <div class="wrap">
+    <div class="eyebrow"><span></span> AKO TO FUNGUJE?</div>
+    <h2>4 jednoduché kroky k vášmu riešeniu</h2>
+    <div class="steps-grid">
+      <article>
+        <div class="step-number">1</div>
+        <div class="step-icon">☏</div>
+        <h3>Kontaktujte nás</h3>
+        <p>Napíšte nám alebo zavolajte. Radi si vypočujeme vaše požiadavky a prejdeme zámer.</p>
+      </article>
+      <article>
+        <div class="step-number">2</div>
+        <div class="step-icon">▤</div>
+        <h3>Obhliadka a návrh</h3>
+        <p>Prejdeme zadanie na mieste alebo z projektu a pripravíme cenovú ponuku.</p>
+      </article>
+      <article>
+        <div class="step-number">3</div>
+        <div class="step-icon">⚙</div>
+        <h3>Realizácia</h3>
+        <p>Práce vykonáme čisto, odborne a podľa vopred dohodnutého rozsahu.</p>
+      </article>
+      <article>
+        <div class="step-number">4</div>
+        <div class="step-icon">✓</div>
+        <h3>Odovzdanie</h3>
+        <p>Prejdeme si hotové dielo, odskúšame funkčnosť a odovzdáme podklady.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow"><span></span> MÁTE PROJEKT?</div>
+      <h2>Poďme ho <em>zrealizovať.</em></h2>
+      <p>Napíšte nám, čo potrebujete vyriešiť. Ozveme sa vám a dohodneme obhliadku alebo ďalší postup.</p>
+      <div class="contact-facts">
         <div>
-          <div class="eyebrow"><span></span>RÝCHLY DOPYT</div>
-          <h2>Potrebujete <em>zapojiť</em> spotrebič alebo zásuvky?</h2>
-          <p>
-            Napíšte, čo potrebujete namontovať, a ozveme sa s najbližším voľným termínom pre Martin, Vrútky, Košťany nad Turcom a okolie.
-          </p>
-          <div class="contact-facts">
-            <div>
-              <b>☎</b>
-              <div>
-                <small>TELEFÓN</small>
-                <strong><a href="tel:+421900000000">+421 900 000 000</a></strong>
-              </div>
-            </div>
-            <div>
-              <b>✉</b>
-              <div>
-                <small>E-MAIL</small>
-                <strong><a href="mailto:info@prologiqon.sk">info@prologiqon.sk</a></strong>
-              </div>
-            </div>
-          </div>
+          <b>⌖</b>
+          <span>
+            <small>OBLASŤ PÔSOBENIA</small>
+            <strong>Martin, Turiec a okolie</strong>
+          </span>
         </div>
-
-        <form action="mailto:info@prologiqon.sk" method="post" enctype="text/plain">
-          <div class="form-head"><strong>NEZÁVÄZNÝ DOPYT</strong><span>DROBNÉ ELEKTRO</span></div>
-          <label for="typ">Typ prác</label>
-          <select id="typ" name="typ">
-            <option>Pripojenie varnej dosky</option>
-            <option>Výmena / montáž zásuviek s kolíkom</option>
-            <option>Výmena / montáž vypínačov</option>
-            <option>Viac položiek naraz</option>
-          </select>
-          <label for="obec">Mesto / obec</label>
-          <input id="obec" name="obec" type="text" placeholder="napr. Martin, Vrútky, Košťany nad Turcom" />
-          <label for="popis">Stručný popis (počet kusov, typ dosky...)</label>
-          <textarea id="popis" name="popis" rows="3" placeholder="Napr. 6 zásuviek, 2 vypínače, 1 indukčná doska"></textarea>
-          <label for="kontakt-input">Telefón alebo e-mail</label>
-          <input id="kontakt-input" name="kontakt" type="text" required />
-          <button class="btn" type="submit">Odoslať dopyt <b>→</b></button>
-          <p class="form-note">Odoslaním súhlasíte so spracovaním kontaktných údajov za účelom odpovede na dopyt.</p>
-        </form>
+        <div>
+          <b>@</b>
+          <span>
+            <small>KONTAKTNÉ ÚDAJE</small>
+            <strong>
+              <a href="tel:+421905897303">+421 905 897 303</a>
+              <a href="mailto:prologiqon@gmail.com">prologiqon@gmail.com</a>
+            </strong>
+          </span>
+        </div>
       </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-top">
-      <a class="footer-logo" href="index.html#domov">
-        <img src="logo.png" alt="PrologIQon" />
-      </a>
-      <p>Elektroinštalácie, smart domácnosť a kamerové systémy • Martin a Turiec</p>
-      <a href="index.html#domov">SPÄŤ NA HLAVNÚ STRÁNKU ↑</a>
     </div>
-    <div class="wrap footer-bottom">
-      <span>© 2026 PrologIQon</span>
-      <a href="index.html#domov">Domov</a>
-    </div>
-  </footer>
 
-  <script>
-    (() => {
-      // Mobilné menu
-      const menuBtn = document.querySelector('.menu');
-      const links = document.querySelector('.links');
-      if (menuBtn && links) {
-        menuBtn.addEventListener('click', () => {
-          const isOpen = links.classList.toggle('open');
-          menuBtn.setAttribute('aria-expanded', String(isOpen));
-        });
-      }
+    <form id="contact-form">
+      <input type="hidden" name="access_key" value="d778e264-7744-4181-adea-b26a5d6d48b6">
+      <div class="form-head">
+        <b>NAPÍŠTE NÁM</b>
+        <span>PROLOGIQON / CONTACT</span>
+      </div>
 
-      // Plynulý vjazd pri scrollovaní (.reveal)
-      const items = document.querySelectorAll('.reveal');
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
-        items.forEach((el) => el.classList.add('visible'));
-        return;
-      }
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-      items.forEach((el) => io.observe(el));
-    })();
-  </script>
+      <label for="name">Vaše meno</label>
+      <input id="name" name="name" required placeholder="Meno a priezvisko">
+
+      <label for="reply">Telefón alebo e-mail</label>
+      <input id="reply" name="reply" required placeholder="Ako vás môžeme kontaktovať?">
+
+      <label for="kind">O akú službu máte záujem?</label>
+      <select id="kind" name="kind">
+        <option>Elektroinštalácie (novostavba / rekonštrukcia)</option>
+        <option>Výroba a zapojenie rozvádzača</option>
+        <option>Kamerové a zabezpečovacie systémy</option>
+        <option>Smart domácnosť</option>
+        <option>Iné</option>
+      </select>
+
+      <label for="message">Vaša správa</label>
+      <textarea id="message" name="message" rows="3" placeholder="Stručne opíšte lokalitu a čo potrebujete vyriešiť"></textarea>
+
+      <button class="btn" type="submit">Odoslať dopyt <b>↗</b></button>
+
+      <p class="form-note" id="form-note">
+        Vaše údaje použijeme na vybavenie vášho dopytu.
+        Viac informácií nájdete v dokumente
+        <a href="ochrana-osobnych-udajov.html" target="_blank" rel="noopener">Ochrana osobných údajov</a>.
+      </p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-top">
+    <a class="brand footer-logo" href="#domov">
+      <img src="prologiqon%20logo%20final%20web.png" alt="PrologIQon">
+    </a>
+    <p>Premyslené elektro riešenia.<br>Technológie s jasným účelom.</p>
+    <a href="#domov">SPÄŤ NAHOR ↑</a>
+  </div>
+
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> PrologIQon. Všetky práva vyhradené.</span>
+    <span>
+      <a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a>
+    </span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
